@@ -1,0 +1,8 @@
+streamlit>=1.38.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+google-genai>=1.0.0
+openai>=1.50.0
+pytest>=8.0.0
+# Optional YouTube transcript helper:
+# youtube-transcript-api>=0.6.2
